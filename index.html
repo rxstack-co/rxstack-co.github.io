@@ -3,29 +3,87 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>RxStack — The reactive X agency for an agentic world</title>
-  <meta name="description" content="RxStack delivers software solutions, consultancy and training for teams building in an agentic world.">
+  <title>RxStack | Software Architecture Consultancy &amp; SME Solutions in Beirut</title>
+  <meta name="description" content="RxStack is a Beirut software architecture consultancy with a track record in distributed, production-grade systems. We build inventory tracking and POS solutions for small and medium businesses, and train engineering teams.">
+  <meta name="keywords" content="software architecture consultancy, distributed systems, inventory tracking system, POS system, software development Beirut, Lebanon, SME software, agentic software, engineering training">
+  <meta name="author" content="RxStack">
+  <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#f4f1ea">
-  <meta property="og:title" content="RxStack — The reactive X agency for an agentic world">
-  <meta property="og:description" content="Software solutions, consultancy and training for an agentic world.">
+  <link rel="canonical" href="https://rxstack-co.github.io/">
+
   <meta property="og:type" content="website">
-  <meta property="og:image" content="assets/logo/og.png">
+  <meta property="og:site_name" content="RxStack">
+  <meta property="og:title" content="RxStack | Software Architecture Consultancy &amp; SME Solutions">
+  <meta property="og:description" content="Distributed, production-grade software architecture. In-house inventory and POS solutions for small and medium businesses. Based in Beirut.">
+  <meta property="og:url" content="https://rxstack-co.github.io/">
+  <meta property="og:image" content="https://rxstack-co.github.io/assets/logo/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="RxStack logo">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RxStack | Software Architecture Consultancy &amp; SME Solutions">
+  <meta name="twitter:description" content="Distributed, production-grade software architecture. In-house inventory and POS solutions for small and medium businesses.">
+  <meta name="twitter:image" content="https://rxstack-co.github.io/assets/logo/og.png">
+
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
   <link rel="preload" href="assets/fonts/space-grotesk-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://rxstack-co.github.io/#website",
+        "url": "https://rxstack-co.github.io/",
+        "name": "RxStack",
+        "description": "Software architecture consultancy and SME software solutions based in Beirut.",
+        "publisher": { "@id": "https://rxstack-co.github.io/#org" },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://rxstack-co.github.io/#org",
+        "name": "RxStack",
+        "alternateName": "RxStack, the reactive X agency",
+        "url": "https://rxstack-co.github.io/",
+        "logo": "https://rxstack-co.github.io/assets/logo/mark.png",
+        "image": "https://rxstack-co.github.io/assets/logo/og.png",
+        "description": "RxStack provides software architecture consultancy, in-house inventory tracking and POS solutions for small and medium businesses, and engineering training, with a track record in distributed, production-grade software.",
+        "email": "mahmoudhachem.d@gmail.com",
+        "telephone": "+96171244839",
+        "address": { "@type": "PostalAddress", "addressLocality": "Beirut", "addressCountry": "LB" },
+        "sameAs": ["https://github.com/rxstack-co"],
+        "knowsAbout": ["Software architecture", "Distributed systems", "Inventory tracking systems", "Point of sale systems", "AI agents", "Software engineering training"],
+        "makesOffer": [
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Software architecture consultancy", "description": "Distributed system design and review, technology strategy, scalability and resilience." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Inventory tracking and POS solutions", "description": "In-house built software for small and medium businesses." } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Engineering training", "description": "Workshops and mentoring on distributed systems, architecture and AI agents." } }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
+  <div class="progress" id="progress" aria-hidden="true"></div>
   <a class="skip" href="#main">Skip to content</a>
 
   <header class="nav" id="nav">
     <div class="nav__in">
-      <a class="nav__logo" href="#top" aria-label="RxStack home"><img src="assets/logo/logo.svg" alt="RxStack" height="50"></a>
+      <a class="nav__logo" href="#top" aria-label="RxStack home"><img src="assets/logo/logo.svg" alt="RxStack" width="190" height="50"></a>
       <nav class="nav__links" id="menu" aria-label="Main">
-        <a href="#about">About</a>
         <a href="#services">Services</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#architecture">Track record</a>
         <a href="#process">Process</a>
-        <a href="#stack">Stack</a>
-        <a class="btn btn--sm nav__cta" href="#contact">Start a project</a>
+        <a class="btn btn--sm nav__cta" href="#contact">Contact us</a>
       </nav>
       <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
     </div>
@@ -34,33 +92,40 @@
   <main id="main">
     <!-- HERO -->
     <section class="hero" id="top">
+      <div class="hero__bg" aria-hidden="true"><i class="blob"></i></div>
       <div class="wrap hero__in">
         <div class="hero__copy">
-          <p class="pill">Software <i></i> Consultancy <i></i> Training</p>
+          <p class="pill">Architecture <i></i> Solutions <i></i> Training</p>
           <h1>The reactive <span class="x">X</span> agency for an <mark>agentic</mark> world.</h1>
-          <p class="lead">We deliver software solutions, provide consultancy and train teams, so your products and people can keep up with software that thinks and acts.</p>
+          <p class="lead">RxStack is a software architecture consultancy and product studio in Beirut. We design distributed, production-grade systems, build in-house solutions for small and medium businesses, and train teams to work in an agentic world.</p>
           <div class="cta">
             <a class="btn" href="#contact">Start a project <span aria-hidden="true">↗</span></a>
-            <a class="btn btn--ghost" href="#services">What we do</a>
+            <a class="btn btn--ghost" href="#solutions">See our solutions</a>
           </div>
+          <ul class="trust" aria-label="Highlights">
+            <li>Distributed systems</li><li>Production-grade</li><li>Beirut, Lebanon</li>
+          </ul>
         </div>
 
         <figure class="loop" aria-label="Diagram of an agent loop: observe, reason, act, react">
-          <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
-            <defs>
-              <path id="ring" d="M200 60a140 140 0 1 1 0 280a140 140 0 1 1 0-280"/>
-            </defs>
-            <g class="loop__bgx" opacity=".07" stroke="#f4f1ea" stroke-width="34" stroke-linecap="round"><path d="M110 110 290 290M110 290 290 110"/></g>
-            <use href="#ring" fill="none" stroke="#f4f1ea" stroke-opacity=".22" stroke-dasharray="3 9" stroke-linecap="round"/>
-            <g class="loop__node"><circle cx="200" cy="60" r="9"/><text x="200" y="36" text-anchor="middle">Observe</text></g>
-            <g class="loop__node"><circle cx="340" cy="200" r="9"/><text x="340" y="232" text-anchor="middle">Reason</text></g>
-            <g class="loop__node"><circle cx="200" cy="340" r="9"/><text x="200" y="372" text-anchor="middle">Act</text></g>
-            <g class="loop__node"><circle cx="60" cy="200" r="9"/><text x="60" y="232" text-anchor="middle">React</text></g>
-            <circle r="7" fill="#c8ff2e"><animateMotion dur="7s" repeatCount="indefinite" rotate="auto"><mpath href="#ring"/></animateMotion></circle>
-            <circle r="16" fill="#c8ff2e" opacity=".25"><animateMotion dur="7s" repeatCount="indefinite"><mpath href="#ring"/></animateMotion></circle>
-            <g transform="translate(168 168)"><image href="assets/logo/mark.svg" width="64" height="64"/></g>
-          </svg>
-          <figcaption>Agents observe, reason, act and react. We build the systems around the loop.</figcaption>
+          <span class="float float--a" aria-hidden="true"><b></b>POS</span>
+          <span class="float float--b" aria-hidden="true"><b></b>Inventory</span>
+          <span class="float float--c" aria-hidden="true"><b></b>Architecture</span>
+          <div class="loop__card">
+            <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
+              <defs><path id="ring" d="M200 60a140 140 0 1 1 0 280a140 140 0 1 1 0-280"/></defs>
+              <g opacity=".07" stroke="#f4f1ea" stroke-width="34" stroke-linecap="round"><path d="M110 110 290 290M110 290 290 110"/></g>
+              <use href="#ring" fill="none" stroke="#f4f1ea" stroke-opacity=".22" stroke-dasharray="3 9" stroke-linecap="round"/>
+              <g class="loop__node"><circle cx="200" cy="60" r="9"/><text x="200" y="36" text-anchor="middle">Observe</text></g>
+              <g class="loop__node"><circle cx="340" cy="200" r="9"/><text x="340" y="232" text-anchor="middle">Reason</text></g>
+              <g class="loop__node"><circle cx="200" cy="340" r="9"/><text x="200" y="372" text-anchor="middle">Act</text></g>
+              <g class="loop__node"><circle cx="60" cy="200" r="9"/><text x="60" y="232" text-anchor="middle">React</text></g>
+              <circle r="7" fill="#c8ff2e"><animateMotion dur="7s" repeatCount="indefinite"><mpath href="#ring"/></animateMotion></circle>
+              <circle r="16" fill="#c8ff2e" opacity=".25"><animateMotion dur="7s" repeatCount="indefinite"><mpath href="#ring"/></animateMotion></circle>
+              <image href="assets/logo/mark.svg" x="168" y="168" width="64" height="64"/>
+            </svg>
+            <figcaption>Agents observe, reason, act and react. We build the systems around the loop.</figcaption>
+          </div>
         </figure>
       </div>
     </section>
@@ -69,10 +134,10 @@
     <section class="marquee" aria-label="Capabilities">
       <div class="marquee__track">
         <ul>
-          <li>Agentic systems</li><li>LLM integration</li><li>Tool use &amp; MCP</li><li>Workflow automation</li><li>Backend engineering</li><li>Cloud &amp; DevOps</li><li>Developer tooling</li><li>Team training</li>
+          <li>Software architecture</li><li>Distributed systems</li><li>Inventory tracking</li><li>POS systems</li><li>Production-grade delivery</li><li>Agentic systems</li><li>Cloud &amp; DevOps</li><li>Team training</li>
         </ul>
         <ul aria-hidden="true">
-          <li>Agentic systems</li><li>LLM integration</li><li>Tool use &amp; MCP</li><li>Workflow automation</li><li>Backend engineering</li><li>Cloud &amp; DevOps</li><li>Developer tooling</li><li>Team training</li>
+          <li>Software architecture</li><li>Distributed systems</li><li>Inventory tracking</li><li>POS systems</li><li>Production-grade delivery</li><li>Agentic systems</li><li>Cloud &amp; DevOps</li><li>Team training</li>
         </ul>
       </div>
     </section>
@@ -81,12 +146,12 @@
     <section class="sec" id="about">
       <div class="wrap about">
         <div class="head reveal">
-          <p class="tag">About us</p>
+          <p class="tag">About RxStack</p>
           <h2>Why <em>reactive</em>, and why <em>agentic</em>?</h2>
         </div>
         <div class="about__text reveal">
           <p><strong>Reactive</strong> systems respond to events as they happen, staying fast, resilient and honest under load. <strong>Agentic</strong> software goes further: it decides and acts on your behalf.</p>
-          <p>RxStack sits where the two meet. We're a small senior team that builds these systems, advises the people choosing how to adopt them, and teaches teams to run them with confidence.</p>
+          <p>RxStack sits where the two meet. We're a small senior team with real production experience in distributed software. We advise on architecture, build our own solutions for small and medium businesses, and teach teams to run it all with confidence.</p>
         </div>
       </div>
     </section>
@@ -96,42 +161,150 @@
       <div class="wrap">
         <div class="head head--wide reveal">
           <p class="tag tag--dark">What we do</p>
-          <h2>Three ways we help you work in an agentic world.</h2>
+          <h2>Architecture, solutions and training, under one roof.</h2>
         </div>
         <div class="trio">
           <article class="svc reveal">
             <span class="svc__n">01</span>
-            <h3>Software solutions</h3>
-            <p>Production-grade software, from first prototype to running system.</p>
+            <h3>Software architecture consultancy</h3>
+            <p>Independent guidance for systems that have to scale, survive failure and stay maintainable.</p>
             <ul>
-              <li>Agentic apps &amp; workflow automation</li>
-              <li>LLM &amp; tool integration into existing systems</li>
-              <li>Web apps, APIs and backends</li>
-              <li>Cloud, CI/CD and developer tooling</li>
+              <li>Distributed system design &amp; review</li>
+              <li>Scalability, resilience and observability</li>
+              <li>Technology strategy and roadmaps</li>
+              <li>Agent and LLM integration design</li>
             </ul>
           </article>
           <article class="svc reveal">
             <span class="svc__n">02</span>
-            <h3>Consultancy</h3>
-            <p>Clear, independent guidance for decisions that are hard to undo.</p>
+            <h3>In-house solutions</h3>
+            <p>Software we design, build and maintain ourselves for small and medium businesses.</p>
             <ul>
-              <li>Architecture &amp; technology strategy</li>
-              <li>Agent design, safety and guardrails</li>
-              <li>Code, security and performance reviews</li>
-              <li>Roadmaps your team can actually execute</li>
+              <li>Inventory tracking systems</li>
+              <li>Point-of-sale (POS) systems</li>
+              <li>Custom business software, and much more</li>
+              <li>Integrations with your existing tools</li>
             </ul>
           </article>
           <article class="svc reveal">
             <span class="svc__n">03</span>
-            <h3>Training</h3>
-            <p>Hands-on learning that sticks, built around your stack and your code.</p>
+            <h3>Training &amp; enablement</h3>
+            <p>Hands-on learning built around your stack, your code and your team.</p>
             <ul>
-              <li>Workshops on agents and LLM engineering</li>
+              <li>Workshops on distributed systems and agents</li>
               <li>Team enablement &amp; engineering practices</li>
               <li>Mentoring for engineers and tech leads</li>
               <li>Custom programs for your organisation</li>
             </ul>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOLUTIONS -->
+    <section class="sec sec--tint" id="solutions">
+      <div class="wrap sol">
+        <div class="sol__copy reveal">
+          <p class="tag">Solutions for small &amp; medium markets</p>
+          <h2>Software that runs the shop&nbsp;floor.</h2>
+          <p class="sol__lead">We build and maintain our own solutions for small and medium businesses, shaped around how they really operate rather than how enterprise software assumes they do.</p>
+          <ul class="ticks">
+            <li><strong>Inventory tracking systems</strong> know what you have, where it is and when to reorder.</li>
+            <li><strong>POS systems</strong> fast, dependable checkout that feeds your stock and your numbers.</li>
+            <li><strong>And much more</strong> tailored tools for your trade, integrated with what you already use.</li>
+          </ul>
+          <a class="btn" href="#contact">Ask about a solution <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="mocks reveal" role="group" aria-label="Illustrative interfaces of a POS and an inventory system">
+          <div class="mock mock--inv" aria-hidden="true">
+            <div class="mock__bar"><i></i><i></i><i></i><span>Inventory</span></div>
+            <div class="inv__top">
+              <div><small>Items tracked</small><b>1,248</b></div>
+              <div><small>Low stock</small><b class="warn">12</b></div>
+              <svg class="spark" viewBox="0 0 120 40"><polyline points="0,32 14,28 28,30 42,20 56,24 70,14 84,18 98,8 120,10" fill="none" stroke="#0e0e0c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="120" cy="10" r="3.4" fill="#c8ff2e" stroke="#0e0e0c" stroke-width="1.6"/></svg>
+            </div>
+            <ul class="inv__rows">
+              <li><span>Olive oil 1L</span><div class="meter"><i style="--w:82%"></i></div><em>164</em></li>
+              <li><span>Basmati rice 5kg</span><div class="meter"><i style="--w:56%"></i></div><em>78</em></li>
+              <li><span>Dish soap</span><div class="meter"><i class="low" style="--w:14%"></i></div><em class="warn">9</em></li>
+              <li><span>Paper bags</span><div class="meter"><i style="--w:68%"></i></div><em>412</em></li>
+            </ul>
+          </div>
+          <div class="mock mock--pos" aria-hidden="true">
+            <div class="mock__bar"><i></i><i></i><i></i><span>POS · Counter 1</span></div>
+            <div class="pos">
+              <div class="pos__grid">
+                <span>Espresso<b>$2.50</b></span><span>Croissant<b>$3.00</b></span><span class="on">Sandwich<b>$5.50</b></span>
+                <span>Juice<b>$3.50</b></span><span>Water<b>$1.00</b></span><span>Cake<b>$4.00</b></span>
+              </div>
+              <div class="pos__cart">
+                <p><span>Sandwich</span><b>$5.50</b></p>
+                <p><span>Espresso ×2</span><b>$5.00</b></p>
+                <p><span>Water</span><b>$1.00</b></p>
+                <p class="tot"><span>Total</span><b>$11.50</b></p>
+                <div class="pay">Charge</div>
+              </div>
+            </div>
+          </div>
+          <p class="mocks__cap">Illustrative interfaces</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARCHITECTURE / TRACK RECORD -->
+    <section class="sec sec--ink" id="architecture">
+      <div class="wrap">
+        <div class="head head--wide reveal">
+          <p class="tag tag--dark">Track record</p>
+          <h2>Distributed by design. <em class="dk">Production-grade</em> by habit.</h2>
+          <p class="sub">We have designed distributed software and run it in production. That experience shapes everything we recommend: systems that stay up under load, fail gracefully and are simple to operate.</p>
+        </div>
+
+        <figure class="dist reveal">
+          <svg viewBox="0 0 720 380" role="img" aria-label="Animated diagram of a distributed system: a client calls a gateway, which routes to services that publish events to a bus feeding downstream consumers">
+            <defs>
+              <path id="p1" d="M120 190H170"/>
+              <path id="p2" d="M280 190C315 190 315 85 350 85"/>
+              <path id="p3" d="M280 190H350"/>
+              <path id="p4" d="M280 190C315 190 315 295 350 295"/>
+              <path id="p5" d="M460 85H520"/>
+              <path id="p6" d="M460 190H520"/>
+              <path id="p7" d="M460 295H520"/>
+              <path id="p8" d="M544 135H600"/>
+              <path id="p9" d="M544 255H600"/>
+            </defs>
+            <g fill="none" stroke="#f4f1ea" stroke-opacity=".28" stroke-width="1.6" stroke-dasharray="4 6">
+              <use href="#p1"/><use href="#p2"/><use href="#p3"/><use href="#p4"/><use href="#p5"/><use href="#p6"/><use href="#p7"/><use href="#p8"/><use href="#p9"/>
+            </g>
+            <g class="dn"><rect x="20" y="165" width="100" height="50" rx="14"/><text x="70" y="195" text-anchor="middle">Client</text></g>
+            <g class="dn dn--hot"><rect x="170" y="165" width="110" height="50" rx="14"/><text x="225" y="195" text-anchor="middle">Gateway</text></g>
+            <g class="dn"><rect x="350" y="60" width="110" height="50" rx="14"/><text x="405" y="90" text-anchor="middle">Orders</text></g>
+            <g class="dn"><rect x="350" y="165" width="110" height="50" rx="14"/><text x="405" y="195" text-anchor="middle">Inventory</text></g>
+            <g class="dn"><rect x="350" y="270" width="110" height="50" rx="14"/><text x="405" y="300" text-anchor="middle">Billing</text></g>
+            <g class="dn dn--bus"><rect x="520" y="40" width="24" height="300" rx="12"/><text transform="translate(537 190) rotate(-90)" text-anchor="middle">event bus</text></g>
+            <g class="dn"><rect x="600" y="110" width="100" height="50" rx="14"/><text x="650" y="140" text-anchor="middle">Reports</text></g>
+            <g class="dn"><rect x="600" y="230" width="100" height="50" rx="14"/><text x="650" y="260" text-anchor="middle">Alerts</text></g>
+            <g fill="#c8ff2e">
+              <circle r="5"><animateMotion dur="1.6s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+              <circle r="5"><animateMotion dur="1.8s" begin=".4s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+              <circle r="5"><animateMotion dur="1.4s" begin=".7s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
+              <circle r="5"><animateMotion dur="1.8s" begin="1s" repeatCount="indefinite"><mpath href="#p4"/></animateMotion></circle>
+              <circle r="5"><animateMotion dur="1.2s" begin="1.2s" repeatCount="indefinite"><mpath href="#p5"/></animateMotion></circle>
+              <circle r="5"><animateMotion dur="1.2s" begin=".2s" repeatCount="indefinite"><mpath href="#p6"/></animateMotion></circle>
+              <circle r="5"><animateMotion dur="1.2s" begin=".9s" repeatCount="indefinite"><mpath href="#p7"/></animateMotion></circle>
+              <circle r="5"><animateMotion dur="1.3s" begin="1.5s" repeatCount="indefinite"><mpath href="#p8"/></animateMotion></circle>
+              <circle r="5"><animateMotion dur="1.3s" begin=".6s" repeatCount="indefinite"><mpath href="#p9"/></animateMotion></circle>
+            </g>
+          </svg>
+          <figcaption>A simplified event-driven architecture: the kind of system we design, review and run.</figcaption>
+        </figure>
+
+        <div class="quad">
+          <article class="reveal"><span>01</span><h3>Resilient by default</h3><p>Timeouts, retries, idempotency and back-pressure designed in, so one failure doesn't become an outage.</p></article>
+          <article class="reveal"><span>02</span><h3>Observable</h3><p>Logs, metrics and traces from day one, so you can see what the system is doing and why.</p></article>
+          <article class="reveal"><span>03</span><h3>Right-sized</h3><p>Scalable where it counts, simple everywhere else. No over-engineering, no dead ends.</p></article>
+          <article class="reveal"><span>04</span><h3>Operable</h3><p>CI/CD, runbooks and clean hand-over, so your team can run it long after we leave.</p></article>
         </div>
       </div>
     </section>
@@ -144,8 +317,8 @@
           <h2>Simple, steady, no&nbsp;surprises.</h2>
         </div>
         <ol class="steps">
-          <li class="reveal"><span>01</span><h3>Discover</h3><p>We learn your product, people and constraints, and agree what "done" looks like.</p></li>
-          <li class="reveal"><span>02</span><h3>Design</h3><p>Architecture and interaction sketched early, reviewed together while changes are cheap.</p></li>
+          <li class="reveal"><span>01</span><h3>Discover</h3><p>We learn your business, people and constraints, and agree what "done" looks like.</p></li>
+          <li class="reveal"><span>02</span><h3>Design</h3><p>Architecture and interaction sketched early and reviewed together while changes are cheap.</p></li>
           <li class="reveal"><span>03</span><h3>Build</h3><p>Short cycles with working software, tests and CI from the very first week.</p></li>
           <li class="reveal"><span>04</span><h3>Hand over</h3><p>Launch, monitoring and documentation, plus training so your team owns what we built.</p></li>
         </ol>
@@ -165,23 +338,57 @@
       </div>
     </section>
 
-    <!-- CTA -->
+    <!-- CONTACT -->
     <section class="sec sec--cta" id="contact">
       <div class="wrap">
         <div class="cta-box reveal">
-          <h2>Let's build something that reacts.</h2>
-          <p>Tell us what you're working on. We'll reply with honest thoughts and a rough plan.</p>
-          <a class="btn btn--ink" href="https://github.com/rxstack-co" target="_blank" rel="noopener">Get in touch on GitHub <span aria-hidden="true">↗</span></a>
+          <div class="cta-box__l">
+            <p class="tag tag--ink">Contact</p>
+            <h2>Let's talk architecture.</h2>
+            <p>Tell us what you're building or fixing. We'll reply with honest thoughts and a rough plan.</p>
+            <ul class="contact" aria-label="Contact details">
+              <li><span>Phone</span><a href="tel:+96171244839">+961 71 244 839</a></li>
+              <li><span>WhatsApp</span><a href="https://wa.me/96171244839" target="_blank" rel="noopener">Message us</a></li>
+              <li><span>Email</span><a href="mailto:mahmoudhachem.d@gmail.com">mahmoudhachem.d@gmail.com</a></li>
+              <li><span>Based in</span><address>Beirut, Lebanon</address></li>
+            </ul>
+          </div>
+          <form class="form" id="form" novalidate>
+            <label>Your name<input name="name" type="text" autocomplete="name" required></label>
+            <label>Your email<input name="email" type="email" autocomplete="email" required></label>
+            <label>How can we help?<textarea name="msg" rows="4" required></textarea></label>
+            <button class="btn btn--ink" type="submit">Send message <span aria-hidden="true">↗</span></button>
+            <p class="form__note" id="formNote" role="status">Opens your email app with the message ready to send.</p>
+          </form>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="foot">
-    <div class="wrap foot__in">
-      <img src="assets/logo/logo-on-dark.svg" alt="RxStack" height="52">
-      <p>The reactive X agency for an agentic world.</p>
-      <p class="foot__r">© <span id="yr">2026</span> RxStack · <a href="https://github.com/rxstack-co" target="_blank" rel="noopener">GitHub</a></p>
+    <div class="wrap">
+      <div class="foot__top">
+        <div class="foot__brand">
+          <img src="assets/logo/logo-on-dark.svg" alt="RxStack" width="200" height="52">
+          <p>The reactive X agency for an agentic world. Software architecture consultancy, in-house solutions and training.</p>
+        </div>
+        <nav class="foot__col" aria-label="Footer">
+          <h4>Explore</h4>
+          <a href="#services">Services</a><a href="#solutions">Solutions</a><a href="#architecture">Track record</a><a href="#process">Process</a>
+        </nav>
+        <div class="foot__col">
+          <h4>Contact</h4>
+          <a href="tel:+96171244839">+961 71 244 839</a>
+          <a href="mailto:mahmoudhachem.d@gmail.com">mahmoudhachem.d@gmail.com</a>
+          <a href="https://wa.me/96171244839" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://github.com/rxstack-co" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <p class="foot__word" aria-hidden="true">RxStack</p>
+      <div class="foot__bot">
+        <p>© <span id="yr">2026</span> RxStack. All rights reserved.</p>
+        <p class="built">Built with <svg class="heart" viewBox="0 0 24 24" role="img" aria-label="love"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 2.7 4.5 6.4 4.5c2.1 0 3.7 1.2 5.6 3.3 1.9-2.1 3.5-3.3 5.6-3.3 3.7 0 5.5 3.9 4 7.3C19.5 16.4 12 21 12 21Z"/></svg> in Beirut</p>
+      </div>
     </div>
   </footer>
 
