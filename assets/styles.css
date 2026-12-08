@@ -28,7 +28,7 @@ h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.035em;line-
 .progress{position:fixed;top:0;left:0;right:0;height:3px;background:var(--lime);transform:scaleX(0);transform-origin:left;z-index:60;box-shadow:0 0 12px var(--lime)}
 
 /* nav */
-.nav{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(244,241,234,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;background:var(--paper);border-bottom:1px solid var(--line);transform:translateZ(0);will-change:transform}
 .nav__in{display:flex;align-items:stretch;justify-content:space-between;width:min(var(--maxw),100%);margin-inline:auto;height:72px;border-inline:1px solid var(--line)}
 .nav__logo{display:flex;align-items:center;padding:0 26px;border-right:1px solid var(--line)}
 .nav__logo img{height:50px;width:auto}
@@ -56,7 +56,7 @@ h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.035em;line-
 /* hero */
 .hero{position:relative;padding:150px 0 90px;border-bottom:1px solid var(--line);overflow:hidden;isolation:isolate}
 .hero__bg{position:absolute;inset:0;z-index:-1;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(ellipse 80% 70% at 70% 35%,#000 20%,transparent 75%);mask-image:radial-gradient(ellipse 80% 70% at 70% 35%,#000 20%,transparent 75%);opacity:.7}
-.blob{position:absolute;right:-8%;top:-12%;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(200,255,46,.55),rgba(200,255,46,0) 65%);filter:blur(30px);animation:drift 16s ease-in-out infinite}
+.blob{position:absolute;right:-8%;top:-12%;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(200,255,46,.55),rgba(200,255,46,0) 65%);will-change:transform;animation:drift 16s ease-in-out infinite}
 @keyframes drift{50%{transform:translate(-50px,40px) scale(1.08)}}
 .hero__in{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
 .pill{display:inline-flex;align-items:center;gap:12px;padding:8px 18px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:.86rem;font-weight:500;margin-bottom:28px}
